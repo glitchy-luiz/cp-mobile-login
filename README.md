@@ -28,5 +28,7 @@ Demonstrar a aplicação de boas práticas em React Native, utilizando **TypeScr
 ```text
 ├── assets/          # Logos e recursos visuais
 ├── components/     # Componentes reutilizáveis (Input, Button)
+    └── CustomButton.tsx
+    └── CustomInput.tsx
 └── App.tsx          # Container principal e lógica de negócio
 └── ...
