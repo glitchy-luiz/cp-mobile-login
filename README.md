@@ -4,7 +4,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![Expo](https://img.shields.io/badge/Expo-1B1F23?style=for-the-badge&logo=expo&logoColor=white)
 
-Uma interface de login de alta fidelidade, desenvolvida com foco em **performance, reutilização de componentes e experiência do usuário (UX)**. O projeto segue padrões visuais de aplicativos modernos como Nubank e Airbnb.
+Uma interface de login de alta fidelidade, desenvolvida com foco em **performance, reutilização de componentes e experiência do usuário (UX)**.
 
 ---
 
@@ -22,7 +22,6 @@ Demonstrar a aplicação de boas práticas em React Native, utilizando **TypeScr
 - **React Hooks:** `useState` para gerenciamento de estado local.
 - **Props Typing:** Interfaces TypeScript para garantir a integridade dos componentes.
 - **Design System:** Paleta de cores moderna (foco em tons de cinza e destaques em rosa/magenta).
-- **Safe Area & Layout:** Tratamento de espaçamentos e áreas seguras do dispositivo.
 
 ## 📁 Estrutura de Pastas
 ```text
@@ -32,3 +31,9 @@ Demonstrar a aplicação de boas práticas em React Native, utilizando **TypeScr
     └── CustomInput.tsx
 └── App.tsx          # Container principal e lógica de negócio
 └── ...
+```
+## Evidência de Tela
+<img width="200" height="auto" alt="image" src="https://github.com/user-attachments/assets/16bf8244-6d11-431f-8956-691d6838dea4" />
+<img width="200" height="auto" alt="image" src="https://github.com/user-attachments/assets/29ea90b2-ce94-4af5-b1e9-707dfd6534ec" />
+
+
