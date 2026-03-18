@@ -18,6 +18,17 @@ Demonstrar a aplicação de boas práticas em React Native, utilizando **TypeScr
 * **Persistência Visual:** Implementação de Switch para a função "Lembrar de mim".
 * **Feedback Tátil:** Uso de `TouchableOpacity` para melhor interação do usuário.
 
+## 📸 Visual do Projeto
+
+<img width="200" height="auto" alt="image" src="https://github.com/user-attachments/assets/16bf8244-6d11-431f-8956-691d6838dea4" />
+<img width="200" height="auto" alt="image" src="https://github.com/user-attachments/assets/29ea90b2-ce94-4af5-b1e9-707dfd6534ec" />
+
+## 🧱 Componentes de Interface (UI)
+* **`Image`**: Logo centralizada com `resizeMode="contain"`.
+* **`TextInput`**: Entradas customizadas para E-mail e Senha.
+* **`Switch`**: Controle binário para persistência de login.
+* **`TouchableOpacity`**: Botões modernos com bordas arredondadas.
+
 ## 🛠️ Tecnologias e Conceitos
 - **React Hooks:** `useState` para gerenciamento de estado local.
 - **Props Typing:** Interfaces TypeScript para garantir a integridade dos componentes.
@@ -32,8 +43,32 @@ Demonstrar a aplicação de boas práticas em React Native, utilizando **TypeScr
 └── App.tsx          # Container principal e lógica de negócio
 └── ...
 ```
-## Evidência de Tela
-<img width="200" height="auto" alt="image" src="https://github.com/user-attachments/assets/16bf8244-6d11-431f-8956-691d6838dea4" />
-<img width="200" height="auto" alt="image" src="https://github.com/user-attachments/assets/29ea90b2-ce94-4af5-b1e9-707dfd6534ec" />
+<h1>Desenvolvedores 🤝</h1>
+<table>
+<tr>
+<th>Desenvolvedor</th>
+<th>Icone</th>
+<th>RM</th>
+</tr>
+<tr></tr>
+<td>Marcello</td>
+<td><a href="https://github.com/MarcelloFMoreira"><img src="https://avatars.githubusercontent.com/u/161846509?v=4" height="50" style="max-width: 100%;"></a></td>
+<td>RM557531</td>
+<tr>
+<td>Guilherme </td>
+<td><a href="https://github.com/guiflores"><img src="https://avatars.githubusercontent.com/u/111022630?v=4" height="50" style="max-width: 100%;"></a></td>
+<td>RM554948</td>
+ </tr>
+<tr>
+<td>Luiz</td>
+<td><a href="https://github.com/glitchy-luiz"><img src="https://avatars.githubusercontent.com/u/84513178?v=4" height="50" style="max-width: 100%;"></a></td>
+<td>RM555561</td>
+ </tr>
+<tr>
+<td>Bruno</td>
+<td><a href="https://github.com/Brunootavioliveira"><img src="https://avatars.githubusercontent.com/u/162759544?v=4" height="50" style="max-width: 100%;"></a></td>
+<td>RM556196</td>
+ </tr>
+</table>
 
 
